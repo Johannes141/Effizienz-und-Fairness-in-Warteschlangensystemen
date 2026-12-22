@@ -1,0 +1,32 @@
+\begin{table}[H]
+\centering
+\caption{Slowdown je Bedienzeitklasse}
+\label{tab:anh_slowdown}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrrrrrr}
+\toprule
+$\rho$ & Regel & $S_{Q1}$ & $S_{Q2}$ & $S_{Q3}$ & $S_{Q4}$ & $S_{\max}$ & $\frac{1}{1-\rho}$ & \% über \\
+\midrule
+0{,}95 & FCFS & 135{,}81 & 39{,}69 & 19{,}36 & 8{,}67 & 135{,}81 & 20{,}00 & 100{,}0 \\
+ & SPT & 8{,}07 & 3{,}37 & 2{,}74 & 8{,}03 & 8{,}99 & 20{,}00 & 0{,}2 \\
+ & PRIO (gleich verteilt) & 135{,}97 & 39{,}75 & 19{,}29 & 8{,}69 & 135{,}97 & 20{,}00 & 100{,}0 \\
+ & PRIO (wenige hohe) & 135{,}71 & 39{,}65 & 19{,}29 & 8{,}68 & 135{,}71 & 20{,}00 & 100{,}0 \\
+ & PRIO (viele hohe) & 135{,}74 & 39{,}56 & 19{,}31 & 8{,}68 & 135{,}74 & 20{,}00 & 100{,}0 \\
+\midrule
+0{,}75 & FCFS & 22{,}76 & 7{,}22 & 3{,}97 & 2{,}24 & 22{,}76 & 4{,}00 & 100{,}0 \\
+ & SPT & 6{,}57 & 2{,}80 & 2{,}18 & 2{,}42 & 6{,}57 & 4{,}00 & 100{,}0 \\
+ & PRIO (gleich verteilt) & 22{,}80 & 7{,}22 & 3{,}95 & 2{,}25 & 22{,}80 & 4{,}00 & 100{,}0 \\
+ & PRIO (wenige hohe) & 22{,}78 & 7{,}23 & 3{,}95 & 2{,}25 & 22{,}78 & 4{,}00 & 100{,}0 \\
+ & PRIO (viele hohe) & 22{,}83 & 7{,}22 & 3{,}95 & 2{,}25 & 22{,}83 & 4{,}00 & 100{,}0 \\
+\midrule
+0{,}55 & FCFS & 9{,}87 & 3{,}54 & 2{,}21 & 1{,}50 & 9{,}87 & 2{,}22 & 100{,}0 \\
+ & SPT & 5{,}07 & 2{,}27 & 1{,}75 & 1{,}58 & 5{,}07 & 2{,}22 & 100{,}0 \\
+ & PRIO (gleich verteilt) & 9{,}89 & 3{,}55 & 2{,}21 & 1{,}50 & 9{,}89 & 2{,}22 & 100{,}0 \\
+ & PRIO (wenige hohe) & 9{,}88 & 3{,}54 & 2{,}21 & 1{,}50 & 9{,}88 & 2{,}22 & 100{,}0 \\
+ & PRIO (viele hohe) & 9{,}91 & 3{,}54 & 2{,}21 & 1{,}50 & 9{,}91 & 2{,}22 & 100{,}0 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\linewidth}{\footnotesize Mittelwerte über 500 Wiederholungen. Die Halbbreite des 95-\%-Konfidenzintervalls beträgt höchstens 4{,}3~\% des Mittelwerts. Q1 bis Q4: Quartile der Bedienzeit (Kapitel 3.3). \% über: Anteil der Wiederholungen mit $S_{\max} > 1/(1-\rho)$.}
+\end{table}

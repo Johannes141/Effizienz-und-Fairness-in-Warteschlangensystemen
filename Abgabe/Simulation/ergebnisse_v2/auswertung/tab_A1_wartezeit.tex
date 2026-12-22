@@ -1,0 +1,20 @@
+\begin{table}[H]
+\centering
+\caption{Mittlere Wartezeit $W_q$ in Minuten}
+\label{tab:anh_wq}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lccccc}
+\toprule
+ & FCFS & SPT & \multicolumn{3}{c}{PRIO} \\
+\cmidrule(lr){4-6}
+$\rho$ & & & gleich & wenige hohe & viele hohe \\
+\midrule
+0{,}95 & 20{,}00 $\pm$ 0{,}86 & 5{,}61 $\pm$ 0{,}16 & 20{,}01 $\pm$ 0{,}86 & 19{,}98 $\pm$ 0{,}86 & 19{,}98 $\pm$ 0{,}87 \\
+0{,}75 & 3{,}23 $\pm$ 0{,}04 & 1{,}68 $\pm$ 0{,}01 & 3{,}23 $\pm$ 0{,}04 & 3{,}23 $\pm$ 0{,}04 & 3{,}23 $\pm$ 0{,}04 \\
+0{,}55 & 1{,}32 $\pm$ 0{,}01 & 0{,}89 $\pm$ 0{,}01 & 1{,}32 $\pm$ 0{,}01 & 1{,}32 $\pm$ 0{,}01 & 1{,}32 $\pm$ 0{,}01 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\linewidth}{\footnotesize Mittelwert über 500 Wiederholungen $\pm$ Halbbreite des 95-\%-Konfidenzintervalls. FCFS und SPT hängen nicht von der Prioritätsverteilung ab und sind für die gleiche Verteilung angegeben.}
+\end{table}

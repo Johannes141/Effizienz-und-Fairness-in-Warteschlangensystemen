@@ -1,0 +1,26 @@
+\begin{table}[H]
+\centering
+\caption{Überholungsrate und Anteil überholter Kunden}
+\label{tab:anh_ueberholung}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lccccc}
+\toprule
+ & FCFS & SPT & \multicolumn{3}{c}{PRIO} \\
+\cmidrule(lr){4-6}
+$\rho$ & & & gleich & wenige hohe & viele hohe \\
+\midrule
+\multicolumn{6}{l}{\textit{Überholungsrate Ü (mittlere Zahl der Überholungen je Kunde)}} \\
+0{,}95 & 0{,}00 $\pm$ 0{,}00 & 4{,}22 $\pm$ 0{,}14 & 10{,}95 $\pm$ 0{,}51 & 6{,}79 $\pm$ 0{,}31 & 13{,}28 $\pm$ 0{,}67 \\
+0{,}75 & 0{,}00 $\pm$ 0{,}00 & 0{,}80 $\pm$ 0{,}01 & 1{,}15 $\pm$ 0{,}02 & 0{,}79 $\pm$ 0{,}01 & 1{,}17 $\pm$ 0{,}02 \\
+0{,}55 & 0{,}00 $\pm$ 0{,}00 & 0{,}28 $\pm$ 0{,}00 & 0{,}30 $\pm$ 0{,}00 & 0{,}22 $\pm$ 0{,}00 & 0{,}28 $\pm$ 0{,}00 \\
+\midrule
+\multicolumn{6}{l}{\textit{Anteil der Kunden, die mindestens einmal überholt werden, in \%}} \\
+0{,}95 & 0{,}0 $\pm$ 0{,}0 & 38{,}2 $\pm$ 0{,}1 & 43{,}9 $\pm$ 0{,}2 & 54{,}0 $\pm$ 0{,}3 & 31{,}6 $\pm$ 0{,}1 \\
+0{,}75 & 0{,}0 $\pm$ 0{,}0 & 24{,}3 $\pm$ 0{,}1 & 24{,}9 $\pm$ 0{,}1 & 26{,}5 $\pm$ 0{,}2 & 18{,}4 $\pm$ 0{,}1 \\
+0{,}55 & 0{,}0 $\pm$ 0{,}0 & 13{,}4 $\pm$ 0{,}1 & 12{,}2 $\pm$ 0{,}1 & 11{,}8 $\pm$ 0{,}1 & 9{,}3 $\pm$ 0{,}1 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\linewidth}{\footnotesize Mittelwert über 500 Wiederholungen $\pm$ Halbbreite des 95-\%-Konfidenzintervalls. FCFS und SPT hängen nicht von der Prioritätsverteilung ab und sind für die gleiche Verteilung angegeben. Der Anteil wird je Wiederholung als Zahl der Kunden mit $n_i > 0$ geteilt durch die Zahl aller Kunden im Auswertungsfenster bestimmt.}
+\end{table}

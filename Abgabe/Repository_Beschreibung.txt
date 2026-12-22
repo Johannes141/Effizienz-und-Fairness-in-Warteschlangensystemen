@@ -1,0 +1,9 @@
+Seminararbeit: Effizienz und Fairness in Warteschlangensystemen
+Paul Sturm, Johannes Hein – Universität Würzburg
+
+
+Inhalt des Repositorys:
+- Simulationsmodell in Python (sim_kern.py, einschwingphase.py, hauptlauf.py, auswertung.py)
+- Messdaten der Erhebung (python input.xlsx, Messung Warteschlangen-2.xlsx)
+- Ergebnisse aller Simulationsläufe, Abbildungen und Ergebnistabellen (ergebnisse_v2/)
+- Anleitung zur Ausführung (README.md)
